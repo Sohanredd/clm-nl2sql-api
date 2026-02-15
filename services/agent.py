@@ -1,7 +1,5 @@
-import duckdb, pandas as pd, pathlib, re
+import sys, os
+sys.path.insert(0, os.path.abspath(os.path.dirname(os.path.dirname(__file__))))
+from agent import FCLMAgent
 
-class FCLMAgent:
-    def __init__(self, db_path):
-        self.con = duckdb.connect(db_path, read_only=True)
-        self.db_path = db_path
-    # ...existing code...
+__all__ = ["FCLMAgent"]
